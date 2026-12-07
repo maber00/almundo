@@ -35,9 +35,9 @@ tags:
   - Ocio
   - Aniversario
 includes:
-  - 4 noches de alojamiento All Inclusive en hotel categoría Esencial (Barceló
-    Bávaro Palace - Riu Palace Bavaro - Grand Bávaro Princess u hotel similar -
-    sujeto a disponibilidad al reservar)
+  - 4 noches de alojamiento All Inclusive en hotel categoría Esencial (Bahía
+    Principe Explore Turquesa
+  - Impressive Punta Cana u hotel similar - sujeto a disponibilidad al reservar)
   - Alimentación (Desayuno-Almuerzo-Cena-Snack-Bar abierto)
   - Traslado aeropuerto – hotel – aeropuerto
   - Asistencia médica internacional
@@ -45,6 +45,7 @@ notIncludes:
   - Tiquetes aéreos
   - Gastos no especificados en el plan
   - excursiones (opcionales)
+  - Propinas
 notes: >-
   - Tiquetes aéreos: No están incluidos en el precio publicado. Podemos
   adicionarlos a tu experiencia y cotizarlos de acuerdo con la ciudad de origen
@@ -52,7 +53,7 @@ notes: >-
 
   - Excursiones: No están incluidas. Si deseas complementar tus vacaciones, podemos adicionar actividades, tours y experiencias para descubrir lo mejor de Punta Cana.
 
-  - Tarifa: El precio publicado es estimado y está sujeto a cambios según la temporada, fecha de viaje, disponibilidad y tarifas de los proveedores al momento de realizar la cotización.
+  - Tarifa: El precio publicado es estimado y desde, está sujeto a cambios según la temporada, fecha de viaje, disponibilidad y tarifas de los proveedores al momento de realizar la cotización.
 
 
   En TripAny Travel personalizamos tu experiencia para que disfrutes Punta Cana a tu manera.
