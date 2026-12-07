@@ -3,21 +3,27 @@ id: puntacanaesencial
 name: "Punta Cana Esencial: Todo Incluido en el Caribe (5D / 4N)"
 type: internacional
 region: Caribe
-price: 2329000
+price: 2699000
 currency: COP
 priceInUsd: false
-originalPrice: 2699000
+originalPrice: 2329000
 duration: 5
 durationText: 5 días / 4 noches
 image: /images/uploads/punta-cana-1.jpg
 gallery:
   - /images/uploads/punta-cana-3.jpg
   - /images/uploads/punta-cana-4-1-.jpg
-description: Vive cinco días de sol, mar y descanso con lo esencial resuelto
-  desde tu llegada al aeropuerto. Este plan está pensado para quienes buscan la
-  comodidad del All Inclusive —alimentación, bebidas y entretenimiento en el
-  resort— con una excelente relación entre inversión y experiencia. Ideal para
-  iniciar tu viaje al Caribe con tranquilidad y respaldo.
+description: >-
+  Disfruta de unas vacaciones inolvidables en las paradisíacas playas de Punta
+  Cana. Esta experiencia está diseñada para quienes desean desconectarse de la
+  rutina y disfrutar del auténtico encanto del Caribe, con la comodidad de un
+  alojamiento bajo modalidad Todo Incluido.
+
+
+  Relájate junto al mar, disfruta de piscinas, gastronomía variada, bebidas y actividades de entretenimiento dentro del resort. Una alternativa ideal para vivir unos días de descanso, diversión y tranquilidad, con los servicios esenciales organizados para que solo tengas que preocuparte por disfrutar.
+
+
+  Ideal para: Viajeros que buscan unas vacaciones en el Caribe con comodidad, entretenimiento y una excelente relación entre precio y experiencia.
 featured: false
 rating: 9
 availability: 10
@@ -40,12 +46,15 @@ notIncludes:
   - Gastos no especificados en el plan
   - excursiones (opcionales)
 notes: >-
-  ¿Qué no incluye esta tarifa terrestre?
+  - Tiquetes aéreos: No están incluidos en el precio publicado. Podemos
+  adicionarlos a tu experiencia y cotizarlos de acuerdo con la ciudad de origen
+  y las fechas de viaje.
+
+  - Excursiones: No están incluidas. Si deseas complementar tus vacaciones, podemos adicionar actividades, tours y experiencias para descubrir lo mejor de Punta Cana.
+
+  - Tarifa: El precio publicado es estimado y está sujeto a cambios según la temporada, fecha de viaje, disponibilidad y tarifas de los proveedores al momento de realizar la cotización.
 
 
-  Tiquetes aéreos: Se cotizan por separado según tu ciudad de salida y fechas de viaje (aplicando la tarifa administrativa de emisión vigente).
-
-
-  Experiencias adicionales y mejoras: Excursiones opcionales (como Isla Saona), traslados privados especiales o upgrades a categorías superiores de habitación/clubes VIP se pueden añadir a medida al momento de armar tu cotización final.
+  En TripAny Travel personalizamos tu experiencia para que disfrutes Punta Cana a tu manera.
 itinerary: []
 ---
