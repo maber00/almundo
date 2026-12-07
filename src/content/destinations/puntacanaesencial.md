@@ -36,8 +36,8 @@ tags:
   - Aniversario
 includes:
   - 4 noches de alojamiento All Inclusive en hotel categoría Esencial (Bahía
-    Principe Explore Turquesa
-  - Impressive Punta Cana u hotel similar - sujeto a disponibilidad al reservar)
+    Principe Explore Turquesa - Impressive Punta Cana u hotel similar - sujeto a
+    disponibilidad al reservar)
   - Alimentación (Desayuno-Almuerzo-Cena-Snack-Bar abierto)
   - Traslado aeropuerto – hotel – aeropuerto
   - Asistencia médica internacional
