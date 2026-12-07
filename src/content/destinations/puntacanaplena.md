@@ -46,6 +46,7 @@ notIncludes:
   - Tiquetes aéreos
   - Gastos no especificados en el plan
   - excursiones (opcionales)
+  - Propinas
 notes: >-
   - Tiquetes aéreos: No están incluidos en el precio publicado. Podemos
   adicionarlos a tu experiencia y cotizarlos de acuerdo con la ciudad de origen
