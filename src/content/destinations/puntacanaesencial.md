@@ -47,4 +47,5 @@ notes: >-
 
 
   Experiencias adicionales y mejoras: Excursiones opcionales (como Isla Saona), traslados privados especiales o upgrades a categorías superiores de habitación/clubes VIP se pueden añadir a medida al momento de armar tu cotización final.
+itinerary: []
 ---
