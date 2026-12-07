@@ -37,7 +37,7 @@ tags:
   - Aniversario
 includes:
   - 4 noches de alojamiento All Inclusive en hotel categoría Esencial (Hard Rock
-  - hyatt u hotel similar - sujeto a disponibilidad al reservar)
+    - Hyatt u hotel similar - sujeto a disponibilidad al reservar)
   - Alimentación (Desayuno-Almuerzo-Cena-Snack-Bar abierto)
   - Traslado aeropuerto – hotel – aeropuerto (en vehículo de lujo - Suburban)
   - Asistencia médica internacional
