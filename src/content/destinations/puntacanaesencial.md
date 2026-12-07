@@ -9,10 +9,10 @@ priceInUsd: false
 originalPrice: 2329000
 duration: 5
 durationText: 5 días / 4 noches
-image: /images/uploads/punta-cana-1.jpg
+image: /images/uploads/impressive-punta-cana-web.jpg
 gallery:
-  - /images/uploads/punta-cana-3.jpg
   - /images/uploads/punta-cana-4-1-.jpg
+  - /images/uploads/punta-cana-1.jpg
 description: >-
   Disfruta de unas vacaciones inolvidables en las paradisíacas playas de Punta
   Cana. Esta experiencia está diseñada para quienes desean desconectarse de la
