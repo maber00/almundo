@@ -29,9 +29,8 @@ tags:
   - Ocio
   - Aniversario
 includes:
-  - 4 noches de alojamiento All Inclusive en hotel categoría Esencial (Barceló
-    Bávaro Palace - Riu Palace Bavaro - Grand Bávaro Princess u hotel similar -
-    sujeto a disponibilidad al reservar)
+  - 4 noches de alojamiento All Inclusive en hotel categoría Esencial (Hard Rock
+    u hotel similar - sujeto a disponibilidad al reservar)
   - Alimentación (Desayuno-Almuerzo-Cena-Snack-Bar abierto)
   - Traslado aeropuerto – hotel – aeropuerto
   - Asistencia médica internacional
