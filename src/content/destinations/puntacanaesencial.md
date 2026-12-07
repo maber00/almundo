@@ -9,7 +9,10 @@ priceInUsd: false
 originalPrice: 2699000
 duration: 5
 durationText: 5 días / 4 noches
-image: /images/uploads/foto-santa-marta-4.jpg
+image: /images/uploads/punta-cana-1.jpg
+gallery:
+  - /images/uploads/punta-cana-3.jpg
+  - /images/uploads/punta-cana-4-1-.jpg
 description: Vive cinco días de sol, mar y descanso con lo esencial resuelto
   desde tu llegada al aeropuerto. Este plan está pensado para quienes buscan la
   comodidad del All Inclusive —alimentación, bebidas y entretenimiento en el
