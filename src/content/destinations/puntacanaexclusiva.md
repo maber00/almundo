@@ -9,10 +9,11 @@ priceInUsd: false
 originalPrice: 6109900
 duration: 5
 durationText: 5 días / 4 noches
-image: /images/uploads/punta-cana-1.jpg
+image: /images/uploads/hard-rock-web-2.jpg
 gallery:
   - /images/uploads/punta-cana-3.jpg
   - /images/uploads/punta-cana-4-1-.jpg
+  - /images/uploads/punta-cana-1.jpg
 description: >-
   Regálate una experiencia extraordinaria en Punta Cana, donde el lujo, la
   exclusividad y el servicio personalizado se convierten en protagonistas de tus
