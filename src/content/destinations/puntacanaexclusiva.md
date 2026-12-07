@@ -3,10 +3,10 @@ id: puntacanaexclusiva
 name: "Punta Cana Exclusiva: Alta Gama & Descanso Absoluto (5D / 4N)"
 type: internacional
 region: Caribe
-price: 6109900
+price: 7699000
 currency: COP
 priceInUsd: false
-originalPrice: 7699000
+originalPrice: 6109900
 duration: 5
 durationText: 5 días / 4 noches
 image: /images/uploads/punta-cana-1.jpg
