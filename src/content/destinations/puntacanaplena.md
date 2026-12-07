@@ -9,10 +9,11 @@ priceInUsd: false
 originalPrice: 4329000
 duration: 5
 durationText: 5 días / 4 noches
-image: /images/uploads/punta-cana-1.jpg
+image: /images/uploads/riu-palace-bavaro-web-2.jpg
 gallery:
   - /images/uploads/punta-cana-3.jpg
   - /images/uploads/punta-cana-4-1-.jpg
+  - /images/uploads/punta-cana-1.jpg
 description: >-
   Descubre una forma especial de disfrutar Punta Cana, combinando hermosas
   playas, instalaciones de mayor categoría y una experiencia de descanso
