@@ -1,6 +1,6 @@
 ---
 id: puntacanaesencial
-name: Punta Cana Esencial (Todo Incluido accesible)
+name: "Punta Cana Esencial: Todo Incluido en el Caribe (5D / 4N)"
 type: internacional
 region: Caribe
 price: 2329000
